@@ -16,3 +16,6 @@ Figure X (boxplots): reptracts_boxplot.R
 
 Dependencies: tract_regex.yml
 list versions here
+
+# Data Availability
+FASTA files of long-read TRACT sequences and the variant identifier file are available on Zenodo: 10.5281/zenodo.24574640
