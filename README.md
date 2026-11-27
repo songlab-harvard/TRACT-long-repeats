@@ -14,7 +14,8 @@ Figure X (heatmap): heatmap.py
 Figure X (CDF): plot_reptracts_cp.py
 Figure X (boxplots): reptracts_boxplot.R
 
-Dependencies: tract_regex.yml
+# Dependencies
+tract_regex.yml
 list versions here
 
 # Data Availability
