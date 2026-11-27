@@ -1,6 +1,6 @@
 # TRACT-long-repeats
 # Overview
-# 
+# Scripts
 1. Run the hprc_download_grep.sh script to extract the TRACT region with flanking sequence from the WGS assemblies.
 
 2. Run the regex_output.py script to remove flanking sequence and identify repeat units for each allele. Clean TRACT sequence and variant proportions per allele are outputted into new directories.
