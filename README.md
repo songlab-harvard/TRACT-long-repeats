@@ -27,4 +27,4 @@ scipy=1.16.3\
 R=4.4.1
 
 # Data Availability
-FASTA files of long-read TRACT sequences, the variant identifier table, and per-allele variant proportion tables for HGSVC3, HPRC, and PP individuals are available on Zenodo: 10.5281/zenodo.24574640
+FASTA files of long-read TRACT sequences, the variant identifier table, and per-allele variant proportion tables for HGSVC3, HPRC, and PP individuals are available on Zenodo: [10.5281/zenodo.24574640](https://zenodo.org/records/24574640)
