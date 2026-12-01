@@ -9,33 +9,21 @@
 
 4. The script variant_identifier.py assigns a number to each variant based on its frequency across all samples.
 
-5. To recreate manuscript figures for long-read TRACT visualization:
-
-Figure 1D: heatmap.py
-Input file:
-
-30mers.toplot
-
-Figure 3A: plot_reptracts_cp.py
-
-Input files:
-
+5. To recreate manuscript figures for long-read TRACT visualization:\
+Figure 1D: heatmap.py\
+Input file:\
+30mers.toplot\
+Figure 3A: plot_reptracts_cp.py\
+Input files:\
 
 # Dependencies
-python=3.12.8
-
-biopython=1.86
-
-regex=2025.7.34
-
-pandas=2.3.3
-
-matplotlib=3.10.7
-
-numpy=2.3.4
-
-scipy=1.16.3
-
+python=3.12.8\
+biopython=1.86\
+regex=2025.7.34\
+pandas=2.3.3\
+matplotlib=3.10.7\
+numpy=2.3.4\
+scipy=1.16.3\
 R=4.4.1
 
 # Data Availability
